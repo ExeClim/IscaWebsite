@@ -5,8 +5,25 @@ For more information, see http://andreasviklund.com/dt_portfolio/in-response/
 
 *{margin:0; padding:0;}
 
+
+/* Google fonts*/
+
+
+@font-face {
+  font-family: 'EBGaramond';
+  font-style: normal;
+  font-weight: normal;
+  src: local('EBGaramond-Regular'), url(EBGaramond-Regular.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'OpenSans';
+  font-style: normal;
+  font-weight: normal;
+  src: local('OpenSans-Regular'), url(OpenSans-Regular.ttf) format('truetype');
+}
+
 /* General styles */
-body {color:#777;font:80% "ABeeZee",Tahoma,sans-serif; line-height:1.5em;}
+body {color:#777;font:90% 'OpenSans',Tahoma,sans-serif; line-height:1.5em;}
 
 a {color:#005eab; text-decoration:none; font-weight:400;color:#005eab;}
 a:hover {text-decoration:underline;color:#555;}
@@ -17,7 +34,7 @@ h1 a:hover {text-decoration:none; color:#888;}
 h2 {font-size:2.8em; color:#555; margin:0 0 10px;}
 h3 {font-size:1.8em; margin:0 0 10px 0;}
 h4 {font-size:1.3em; margin:0 0 10px 0;}
-h1,h2,h3, h4 {font-family: 'Enriqueta', sans-serif; color:#005eab; font-weight:400; line-height:1.4em;}
+h1,h2,h3, h4 {font-family: 'EBGaramond', sans-serif; color:#005eab; font-weight:400; line-height:1.4em;}
 
 
 
