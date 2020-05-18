@@ -13,3 +13,12 @@ python -m http.server
 
 Then navigate to localhost:8000 in your browser. 
 
+## Updating the publication list
+
+It would be nice to keep the publication list up-to-date, so please do the
+following to update it if you have a new paper using Isca. 
+
+1. Add the details of your paper to the bibtex file `publications/isca_papers.bib`.
+2. Run the script `publications/make_pub_list.sh`. For this to work you'll need
+   pandoc and pandoc-citeproc installed on your system.
+3. Commit and push your changes to the master.
