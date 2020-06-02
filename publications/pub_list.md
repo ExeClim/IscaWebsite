@@ -1,5 +1,5 @@
 ---
-bibliography: isca_papers.bib
+bibliography: isca_papers_rev.bib
 nocite: '@*'
 ...
 

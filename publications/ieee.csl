@@ -247,6 +247,10 @@
       <text variable="locator"/>
     </group>
   </macro>
+  
+  <macro name="citation-number">
+    <text variable="citation-number"/>
+  </macro>
   <!-- Citation -->
   <citation collapse="citation-number">
     <sort>
@@ -261,6 +265,11 @@
   </citation>
   <!-- Bibliography -->
   <bibliography entry-spacing="0" second-field-align="flush">
+    <sort>
+      <key variable="issued" sort="descending"/>
+      <key variable="citation-number" sort="descending"/>
+      <key variable="citation-number" sort="descending"/>
+    </sort>
     <layout suffix=".">
       <!-- Citation Number -->
       <text variable="citation-number" prefix="[" suffix="]"/>
