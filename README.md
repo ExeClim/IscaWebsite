@@ -22,3 +22,9 @@ following to update it if you have a new paper using Isca.
 2. Run the script `publications/make_pub_list.sh`. For this to work you'll need
    pandoc and pandoc-citeproc installed on your system.
 3. Commit and push your changes to the master.
+
+The bibliography is constructed using a Citation Style Language file,
+`publications/ieee.csl`, adapted from [this original
+file](https://github.com/citation-style-language/styles/blob/master/ieee.csl),
+which is released under a [CC BY-SA 2.0
+licence](https://creativecommons.org/licenses/by-sa/2.0/).
